@@ -1,54 +1,136 @@
-// The words the site's own code writes, in every language the site serves.
-//
-// Page copy lives in content/*.json. Everything else a visitor reads comes
-// from here: a tool's labels, buttons, placeholders, progress and result
-// states, error messages and their fixes, aria-labels, the header's and the
-// footer's own words. A component never writes a sentence inline.
-//
-// How a page uses it: the page (a server component) knows its language
-// (the resolved locale's code, or siteConfig.language) and passes
-// `uiStringsFor(language)` to its "use client" tool as a prop; the tool
-// renders `t.someKey`. This module imports nothing, so a client component
-// that does import it ships only these strings, never lib/site-config.json.
-// A new language is then a data change: add its entry below and its pages
-// under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
-
-/** Every string the site's code uses, in the primary language. */
-const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
-} satisfies Record<string, string>;
-
-export type UiStringKey = keyof typeof primary;
-export type UiStrings = Record<UiStringKey, string>;
-
-/** Each secondary language, keyed by its locale code ("es", "pt"). Written
- * for that market, not translated word for word: its examples, units and
- * genres are the ones its visitors know. A key left out shows the primary
- * text, which QA reports on that locale's pages. */
-const translations: Record<string, Partial<UiStrings>> = {
+export type UiStrings = {
+  chooseFile: string;
+  dropBook: string;
+  orPaste: string;
+  paste: string;
+  pasteHint: string;
+  voiceLabel: string;
+  speedLabel: string;
+  moreOptions: string;
+  needPassage: string;
+  readPassage: string;
+  reading: string;
+  stop: string;
+  play: string;
+  pause: string;
+  downloadWav: string;
+  downloadMp3: string;
+  trySample: string;
+  sampleLabel: string;
+  sampleHeard: string;
+  clear: string;
+  undo: string;
+  chapterLabel: string;
+  duration: string;
+  words: string;
+  pages: string;
+  modelNote: string;
+  noText: string;
+  scanned: string;
+  unsupported: string;
+  modelFailed: string;
+  readFailed: string;
+  encodeFailed: string;
+  genericError: string;
+  progressLabel: string;
+  mp3Paid: string;
+  chooseBook: string;
+  addPassage: string;
+  read: string;
+  opening: string;
+  readyToPlay: string;
+  voiceRead: string;
+  chapters: string;
+  skip: string;
+  menu: string;
+  close: string;
+  send: string;
+  sending: string;
+  sent: string;
+  sendFailed: string;
+  emailLabel: string;
+  messageLabel: string;
+  nameLabel: string;
+  monthly: string;
+  yearly: string;
+  currentPlan: string;
+  notNow: string;
+  waitCompare: string;
+  limitTitle: string;
+  resultOffer: string;
+  freeLimit: string;
+  paidLimit: string;
+  subscribe: string;
+  cancelAnytime: string;
 };
 
-/** The strings of one language, the primary text filling any key it lacks. */
-export function uiStringsFor(language: string): UiStrings {
-  const code = (language || "").trim().toLowerCase();
-  const own = translations[code] ?? translations[code.split("-")[0]] ?? {};
-  return { ...primary, ...own } as UiStrings;
-}
+const en: UiStrings = {
+  chooseFile: "Choose file",
+  dropBook: "Drop your book here, or choose a file",
+  orPaste: "Or paste a passage",
+  paste: "Paste",
+  pasteHint: "Paste the passage you want read",
+  voiceLabel: "Voice",
+  speedLabel: "Speed",
+  moreOptions: "More options",
+  needPassage: "Add a passage",
+  readPassage: "Read this passage",
+  reading: "Reading this passage",
+  stop: "Stop",
+  play: "Play",
+  pause: "Pause",
+  downloadWav: "Download WAV",
+  downloadMp3: "Download MP3",
+  trySample: "Try this sample",
+  sampleLabel: "Sample",
+  sampleHeard: "What you heard",
+  clear: "Clear",
+  undo: "Undo",
+  chapterLabel: "Chapter",
+  duration: "Duration",
+  words: "Words",
+  pages: "Pages",
+  modelNote: "First listen downloads the English voice once, about 92 MB, then later visits reuse it.",
+  noText: "This file has no selectable text. Paste the passage, or use a text-layer PDF or EPUB.",
+  scanned: "This PDF looks scanned. Paste the passage, or use a text-layer PDF or EPUB.",
+  unsupported: "Use an EPUB, a text-layer PDF, or a plain text file.",
+  modelFailed: "The English voice could not load. Check your connection and try again.",
+  readFailed: "This passage could not be read. Try a shorter passage or another voice.",
+  encodeFailed: "The audio could not be encoded. The WAV is still ready to download.",
+  genericError: "Something went wrong. The file is still here. Try again.",
+  progressLabel: "Reading progress",
+  mp3Paid: "MP3 is included with a paid plan. WAV is ready now.",
+  chooseBook: "Choose your book",
+  addPassage: "Add a passage",
+  read: "Read",
+  opening: "Opening",
+  readyToPlay: "Ready to play",
+  voiceRead: "Voice",
+  chapters: "Chapters",
+  skip: "Skip to content",
+  menu: "Menu",
+  close: "Close",
+  send: "Send",
+  sending: "Sending",
+  sent: "Message stored. We will reply by email.",
+  sendFailed: "The message could not be stored. Try again.",
+  emailLabel: "Email",
+  messageLabel: "Message",
+  nameLabel: "Name",
+  monthly: "Monthly",
+  yearly: "Yearly",
+  currentPlan: "Current plan",
+  notNow: "Not now",
+  waitCompare: "Free reads run on this device. A paid plan keeps the same reader with a longer monthly allowance.",
+  limitTitle: "This file is over the free limit",
+  resultOffer: "Keep the next book",
+  freeLimit: "Free",
+  paidLimit: "Paid",
+  subscribe: "Start with Studio",
+  cancelAnytime: "Cancel anytime.",
+};
 
-/** Fill "{name}" slots: formatMessage(t.toolErrorTooLarge, { limit: "50 MB" }). */
-export function formatMessage(template: string, values: Record<string, string | number>): string {
-  return template.replace(/\{(\w+)\}/g, (slot, name: string) => (name in values ? String(values[name]) : slot));
-}
-
-/** A number as this language writes it (1,234.5 or 1.234,5). */
-export function formatNumber(value: number, language: string, options?: Intl.NumberFormatOptions): string {
-  return new Intl.NumberFormat(language || "en", options).format(value);
-}
-
-/** A price in its own currency, as this language writes it (R$ 29,90, 9,99 €). */
-export function formatPrice(amount: number, currency: string, language: string): string {
-  return new Intl.NumberFormat(language || "en", { style: "currency", currency }).format(amount);
+export function uiStringsFor(language: string | undefined): UiStrings {
+  void language;
+  return en;
 }

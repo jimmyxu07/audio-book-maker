@@ -21,6 +21,12 @@ binding = "CF_VERSION_METADATA"
 [vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-fb838bcd-026-audio-book-make.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_fb838bcd-026-audio-book-make"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "audio-book-maker-preview"
+database_id = "26257021-a19b-46dd-b4f1-3d5ac3ad6dd1"
 
 [env.preview]
 name = "audio-book-maker-preview"
@@ -41,6 +47,12 @@ binding = "CF_VERSION_METADATA"
 [env.preview.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-fb838bcd-026-audio-book-make.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
+SHIPSITE_PROJECT_ID = "prj_fb838bcd-026-audio-book-make"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "audio-book-maker-preview"
+database_id = "26257021-a19b-46dd-b4f1-3d5ac3ad6dd1"
 
 [env.production]
 name = "audio-book-maker"
@@ -61,3 +73,9 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-fb838bcd-026-audio-book-make.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_fb838bcd-026-audio-book-make"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "audio-book-maker-production"
+database_id = "4d8052ea-9d65-4be3-be58-2e583c7e7b6d"
