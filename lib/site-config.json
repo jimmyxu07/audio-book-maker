@@ -1,0 +1,952 @@
+{
+  "title": "Audiobook Maker",
+  "description": "Open your EPUB, PDF, or pasted text, preview a voice in your browser, and export an MP3. Your file stays on your device.",
+  "brandName": "Audiobook Maker",
+  "domain": "audio-book-maker.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Audiobook Maker: turn your book into an MP3",
+    "description": "Audiobook Maker reads your EPUB, text-layer PDF or pasted text in the browser with Kokoro. Free preview. Paid plans export a standard MP3.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Audiobook Maker",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:d7b43ff170580452ba4275c5514225df3dea444b15dbc3f44b38761aaf25b2bc",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Audiobook Maker pricing",
+    "description": "Audiobook Maker pricing for authors who already heard their own passage and want the chapter as a standard MP3.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "a65f57c5608fade98e5a8c4067ada342710f5267aa95be98a53919096c443199",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:82b9b9b94472a01f4ed758cb17e82f6c599c250a5bc9b8217e455776ad37528c",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact Audiobook Maker",
+    "description": "Write to Audiobook Maker about a result that looks wrong, a missing feature, a plan, or a privacy request.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "d21517648b0017254eeb749926cc00fd16478542ed986751da25452978431bf4",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:2d88d71178093f84d52802f8a154ac3bef342df872c78f269f085f1bfca3164a",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Audiobook Maker privacy",
+    "description": "What Audiobook Maker handles: the file you open, your account email, and payment records held by the checkout provider.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "c161dc9cb6011a775b45e068f1af78dd615b25be4ee2ff154b26969b36a99c5b",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:81ce84a2131bebd9818b005da90ab5aba5fdc0e19eb49202f3f5a401159b597b",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Audiobook Maker terms of use",
+    "description": "Terms for Audiobook Maker, an independent site run by its owner. What you may narrate, how Kokoro runs on your device, paid plans, and how to report misuse.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "71a22d94de2486b238070576038ae5fdb63100f976e2a7576e8be5522c9e9e6f",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:b768e3f2c8963b7348cf29a742f4f7baeb80a79a02b9f7a46e15a61a8511f572",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/compare/makeanaudiobook/",
+    "contentKey": "compare-makeanaudiobook",
+    "title": "Audiobook Maker compared with Make an Audiobook",
+    "description": "Compare Audiobook Maker with Make an Audiobook on charges, files, and where narration runs. Not an affiliated or official page.",
+    "index": false,
+    "canonical": "/compare/makeanaudiobook/",
+    "navLabel": "Compare",
+    "role": "compare",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/compare/makeanaudiobook/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "b378ec0656922dba3c659a2124f820d34b6a58008a2448ba649157305bc4a75a",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:3576f8bbeacf18e6dd72eba1e8d64b4b60cf2e3a2b5df4fedd1d454cc5bd5781",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Audiobook Maker cookie notice",
+    "description": "Cookies on Audiobook Maker: a session cookie after sign-in, what stays on your device, and how to block a cookie you do not want.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Audiobook Maker cookie notice",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "a0c686ec8cd094fc42d614743d18e98256b70677fee8bd803b32df9ec1f776ec",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:46ec7bb021a549f8f01741e5fd97e2c42b5839bf2858084c0c40c31c22bee412",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Audiobook Maker refund policy",
+    "description": "Refunds on Audiobook Maker: which charges come back, how monthly plans stop, and what a request through the contact form must include.",
+    "index": false,
+    "canonical": "/refund/",
+    "navLabel": "Audiobook Maker refund policy",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "90a7decfa29c2962c42d67d482bd1350c084c6007a8b33f6f31754cf720c245d",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:0a254845c569f421f58dabe7ecb6e622bc0ad97373c524f849a276a5390d4b3f",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  }
+],
+  "nav": [
+  {
+    "label": "Audiobook Maker",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  },
+  {
+    "label": "Compare",
+    "href": "/compare/makeanaudiobook/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#16324a",
+  "surface": "#21425e",
+  "text": "#f4efe6",
+  "accent": "#e0a23a",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "A tool stage on a deep navy field, then a reading column of",
+  "navigationModel": "Mark and wordmark left, Pricing, Compare and Contact grouped",
+  "heroComposition": "One compact centred title, then one wide chapter card. Nothi",
+  "radiusFamily": "14px on the chapter card, 10px on buttons, 8px on the voice",
+  "buttonGeometry": "Filled rectangles, 48px tall, 10px radius. The primary is wa",
+  "surfaceTreatment": "The card is one tone lighter than the navy ground. No shadow",
+  "backgroundTexture": "None. The ground is flat navy. The chapter bar is the only r",
+  "dataDisplay": "Limits and plan differences as tables that restack into labe",
+  "iconLanguage": "No icon tiles. The only drawn marks are the page-fold logo a",
+  "sectionSequence": [
+    "tool",
+    "how-it-works",
+    "limits",
+    "how-others-charge",
+    "close"
+  ],
+  "density": "comfortable",
+  "motion": "responsive",
+  "motionMotifs": [
+    "The chapter bar fills from the left as the passage is read,",
+    "Play becomes Pause in place, with no extra icon motion."
+  ],
+  "typeScale": 1.25,
+  "headingWeight": 700,
+  "headingCase": "none",
+  "contentMeasure": 68,
+  "maxWidth": 1120,
+  "colors": {
+    "background": "#16324a",
+    "surface": "#21425e",
+    "text": "#f4efe6",
+    "accent": "#e0a23a",
+    "secondary": "#f0d7a2",
+    "gradient": {
+      "angle": 195,
+      "from": "#2e3f48",
+      "to": "#535445"
+    },
+    "font": "Figtree, \"Segoe UI\", sans-serif",
+    "headingFont": "\"Libre Baskerville\", Georgia, serif"
+  },
+  "variantDefaults": {
+    "hero": "One compact centred line that reads as the tool's or the pag",
+    "tool": "Chapter bench: drop or paste, four voice names, one read but",
+    "faq": "Questions as rows on the ground, no boxes.",
+    "footer": "A deeper navy band, link groups, and the smallprint.",
+    "cards": "Flat cards one tone above the ground. The recommended plan c"
+  },
+  "aestheticDirection": "chapter bar",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1.15,
+      "section": 1.3
+    },
+    "displayFloorBoost": 1.05,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.6,
+      "distance": 0.4,
+      "ease": "cubic-bezier(0.2,0.7,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Hear the chapter before you keep it.",
+    "lede": "Open your own book, listen to one passage, and take the MP3 only if it is worth keeping."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "stack",
+        "children": [
+          {
+            "type": "hero",
+            "variant": "one compact centred title line, nothing under it",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "chapter bench: one wide card, drop or paste, four voice name",
+            "capability": "passage-read"
+          }
+        ]
+      },
+      {
+        "type": "prose",
+        "source": "how-it-works",
+        "emphasis": "normal"
+      },
+      {
+        "type": "steps",
+        "source": "how-it-works"
+      },
+      {
+        "type": "table",
+        "source": "limits",
+        "mobilePresentation": "cards"
+      },
+      {
+        "type": "prose",
+        "source": "how-others-charge",
+        "emphasis": "quiet"
+      },
+      {
+        "type": "actions",
+        "source": "how-others-charge",
+        "label": "Read a passage"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one line naming the page, then the plan row"
+        },
+        {
+          "type": "cards",
+          "variant": "four plan cards in one row, Author marked recommended",
+          "source": "plans"
+        },
+        {
+          "type": "table",
+          "source": "comparison",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one line naming the page"
+        },
+        {
+          "type": "prose",
+          "source": "what-to-write"
+        },
+        {
+          "type": "prose",
+          "source": "what-we-cannot",
+          "emphasis": "quiet"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/compare/makeanaudiobook/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one line naming the comparison"
+        },
+        {
+          "type": "table",
+          "source": "verified-charges",
+          "emphasis": "lead",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "prose",
+          "source": "where-they-win"
+        },
+        {
+          "type": "prose",
+          "source": "where-we-differ"
+        },
+        {
+          "type": "actions",
+          "label": "Read a passage"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "prose",
+          "source": "what-is-handled"
+        },
+        {
+          "type": "prose",
+          "source": "who-handles-it"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "prose",
+          "source": "who-accepts"
+        },
+        {
+          "type": "prose",
+          "source": "your-text"
+        },
+        {
+          "type": "prose",
+          "source": "narration"
+        },
+        {
+          "type": "prose",
+          "source": "prohibited-use"
+        },
+        {
+          "type": "prose",
+          "source": "plans"
+        },
+        {
+          "type": "prose",
+          "source": "no-affiliation"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "prose",
+          "source": "what-we-store"
+        },
+        {
+          "type": "prose",
+          "source": "cookies-we-set"
+        },
+        {
+          "type": "prose",
+          "source": "your-choice"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "prose",
+          "source": "when-we-refund"
+        },
+        {
+          "type": "prose",
+          "source": "cancel"
+        },
+        {
+          "type": "prose",
+          "source": "how-to-ask"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "passage-read",
+    "title": "Read this passage",
+    "jtbd": "Open an EPUB, a text-layer PDF, or pasted text in the browser, narrate the selected passage with Kokoro on the device, and encode a standard MP3 the visitor can play.",
+    "inputs": [
+      {
+        "id": "book",
+        "kind": "file",
+        "label": "Open a book",
+        "required": true
+      },
+      {
+        "id": "passage",
+        "kind": "text",
+        "label": "Or paste a passage",
+        "placeholder": "Paste the passage you want to hear"
+      },
+      {
+        "id": "voice",
+        "kind": "select",
+        "label": "Voice",
+        "required": true,
+        "options": [
+          {
+            "value": "af_heart",
+            "label": "Heart"
+          },
+          {
+            "value": "af_bella",
+            "label": "Bella"
+          },
+          {
+            "value": "am_adam",
+            "label": "Adam"
+          },
+          {
+            "value": "am_michael",
+            "label": "Michael"
+          }
+        ]
+      }
+    ],
+    "output": {
+      "label": "Passage playback",
+      "description": "A playable reading of the selected passage and a standard MP3. The visible result names the voice and offers playback."
+    },
+    "acceptance": [
+      {
+        "id": "basic",
+        "given": {
+          "passage": "The door opened onto a quiet street.",
+          "voice": "af_heart"
+        },
+        "expect": [
+          {
+            "kind": "non-empty"
+          },
+          {
+            "kind": "contains",
+            "value": "Heart"
+          },
+          {
+            "kind": "contains",
+            "value": "quiet street"
+          }
+        ]
+      },
+      {
+        "id": "other-voice",
+        "given": {
+          "passage": "She closed the book and listened.",
+          "voice": "am_adam"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Adam"
+          },
+          {
+            "kind": "not-contains",
+            "value": "Heart"
+          }
+        ]
+      },
+      {
+        "id": "short",
+        "given": {
+          "passage": "Hello.",
+          "voice": "af_bella"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Bella"
+          },
+          {
+            "kind": "contains",
+            "value": "Hello"
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "The file and the passage stay in the browser. Kokoro and the MP3 encode run on the device. Nothing is uploaded for the free preview."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Open an EPUB, a text-layer PDF, or pasted text in the browser, narrate the selected passage with Kokoro on the device, and encode a standard MP3 the visitor can play."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","live_payment_keys"],"reviewPricing":true},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": null,
+  "assetPlan": [
+  {
+    "path": "/images/entities/audiobook-maker.svg",
+    "subject": "Audiobook Maker",
+    "purpose": "",
+    "alt": "Audiobook Maker",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "audiobook-maker",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/makeanaudiobook.svg",
+    "subject": "Make an Audiobook",
+    "purpose": "",
+    "alt": "Make an Audiobook",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "makeanaudiobook",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/elevenlabs.svg",
+    "subject": "ElevenLabs",
+    "purpose": "",
+    "alt": "ElevenLabs",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "elevenlabs",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/speechify.svg",
+    "subject": "Speechify",
+    "purpose": "",
+    "alt": "Speechify",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "speechify",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/price.svg",
+    "subject": "Price",
+    "purpose": "",
+    "alt": "Price",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "price",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/period.svg",
+    "subject": "How long it lasts",
+    "purpose": "",
+    "alt": "How long it lasts",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "period",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/exports.svg",
+    "subject": "Exports a month",
+    "purpose": "",
+    "alt": "Exports a month",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "exports",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/mp3.svg",
+    "subject": "Chapter MP3",
+    "purpose": "",
+    "alt": "Chapter MP3",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "mp3",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/home-tool-charge.svg",
+    "subject": "Home tool narration and download",
+    "purpose": "",
+    "alt": "Home tool narration and download",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "home-tool-charge",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/production-studio-unlock.svg",
+    "subject": "Production studio generate and download",
+    "purpose": "",
+    "alt": "Production studio generate and download",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "production-studio-unlock",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#16324a;--surface:#21425e;--text:#f4efe6;--accent:#e0a23a;--secondary:#f0d7a2;--on-accent:#1c1408;--heading-font:\"Libre Baskerville\",Georgia,serif;--font:Figtree,\"Segoe UI\",sans-serif;--radius:14px}html,body{background:var(--background);color:var(--text);font-family:var(--font)}h1,h2,h3{font-family:var(--heading-font);font-weight:700}.ss-primary{background:var(--accent);color:var(--on-accent);min-height:48px;border-radius:10px}.ss-primary:hover{background:#c48b28}.ss-primary:focus-visible{outline:3px solid var(--secondary);outline-offset:2px}.ss-primary[aria-disabled=true]{opacity:.55}button:disabled{opacity:.5}",
+  "qualityData": {"cloudUploads":false,"retentionDays":0,"donation":false},
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "passage-read"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Figtree:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Product",
+    "links": [
+      {
+        "label": "Audiobook Maker",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      },
+      {
+        "label": "Compare",
+        "href": "/compare/makeanaudiobook/"
+      }
+    ]
+  },
+  {
+    "title": "Reach us",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Trust",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      },
+      {
+        "label": "Refunds",
+        "href": "/refund/"
+      }
+    ]
+  }
+],
+  "footerNote": "Audiobook Maker is an independent site run by its owner. It is not Audible, not LibriVox, and not Make an Audiobook. Preview runs in your browser. A paid plan exports a standard MP3; it is not financial, legal or publishing advice."
+}

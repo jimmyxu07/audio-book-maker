@@ -1,0 +1,15 @@
+{
+  "available": [
+    "/images/entities/audiobook-maker.svg",
+    "/images/entities/makeanaudiobook.svg",
+    "/images/entities/elevenlabs.svg",
+    "/images/entities/speechify.svg",
+    "/images/entities/price.svg",
+    "/images/entities/period.svg",
+    "/images/entities/exports.svg",
+    "/images/entities/mp3.svg",
+    "/images/entities/home-tool-charge.svg",
+    "/images/entities/production-studio-unlock.svg"
+  ],
+  "missing": []
+}

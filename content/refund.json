@@ -1,0 +1,103 @@
+{
+  "title": "Audiobook Maker refund policy",
+  "description": "Refunds on Audiobook Maker: which charges come back, how monthly plans stop, and what a request through the contact form must include.",
+  "h1": "Audiobook Maker refunds",
+  "heroText": "This page is the refund and cancel rule for paid plans. Audiobook Maker is an independent site run by its owner.",
+  "ctas": [
+    {
+      "label": "Make an MP3",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Check plan prices",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "when-we-refund",
+      "title": "When a charge comes back",
+      "body": "A charge is refunded only when it is duplicated or the plan was never made available. A change of mind is not a refund.",
+      "items": [
+        {
+          "title": "Duplicate charge",
+          "body": "A second charge for the same plan on the same day is refunded in full to the original payment method."
+        },
+        {
+          "title": "Plan never available",
+          "body": "If you paid and the plan was never made available on your account, that charge is refunded in full."
+        },
+        {
+          "title": "After a breach",
+          "body": "If access ends because you broke the [terms of use](/terms/), unused exports in that period are not refunded."
+        }
+      ]
+    },
+    {
+      "id": "cancel",
+      "title": "Cancel a renewing plan",
+      "body": "Author and Studio renew each month until you cancel. Cancel before renewal and the next month is not charged; the paid month is not prorated.",
+      "items": [
+        {
+          "title": "Author",
+          "body": "Author is $12 a month with 40 exports per month."
+        },
+        {
+          "title": "Studio",
+          "body": "Studio is $29 a month with 120 exports per month."
+        },
+        {
+          "title": "Export Pass",
+          "body": "Export Pass is $9.99 once, lasts 31 days, with 12 exports per month. It does not renew."
+        }
+      ]
+    },
+    {
+      "id": "how-to-ask",
+      "title": "How to ask",
+      "body": "Send the request through the contact form. A qualifying refund goes back to the original payment method.",
+      "steps": [
+        {
+          "title": "Open the form",
+          "body": "Use [the contact form](/contact/). Do not send a card number or a password in the message."
+        },
+        {
+          "title": "Include the charge facts",
+          "body": "Name the plan, the charge date, and whether the plan never appeared or the charge was duplicated."
+        },
+        {
+          "title": "What happens next",
+          "body": "The owner reviews the message. If the charge qualifies, the refund uses the original payment method. Bank timing is not ours to set."
+        },
+        {
+          "title": "Not a billing question",
+          "body": "A narration that sounds wrong is not a refund by itself. How a message is kept is on [the privacy page](/privacy/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Refunds",
+            "item": "https://site.example/refund/"
+          }
+        ]
+      }
+    ]
+  }
+}

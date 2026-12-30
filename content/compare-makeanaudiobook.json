@@ -1,0 +1,220 @@
+{
+  "title": "Audiobook Maker compared with Make an Audiobook",
+  "description": "Compare Audiobook Maker with Make an Audiobook on charges, files, and where narration runs. Not an affiliated or official page.",
+  "h1": "Compare Audiobook Maker and Make an Audiobook",
+  "heroText": "This page compares Audiobook Maker with Make an Audiobook so you can choose before you spend time or money. Their strengths come first.",
+  "ctas": [
+    {
+      "label": "Make an MP3",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Check plan prices",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "where-they-win",
+      "title": "Where they win",
+      "body": "Make an Audiobook is the stronger fit for a finished book file and studio tools. Points below are from their pages, as of 30 Dec 2026.",
+      "items": [
+        {
+          "title": "Chaptered book file",
+          "body": "Their home tool can save an M4B, one file with chapter markers, and a chapter file per chapter ([Make an Audiobook](https://makeanaudiobook.com/))."
+        },
+        {
+          "title": "Voice preview",
+          "body": "A voice preview plays a short excerpt before the whole book runs ([Make an Audiobook](https://makeanaudiobook.com/))."
+        },
+        {
+          "title": "More manuscript types",
+          "body": "They also open Word and Markdown, not only EPUB and PDF ([Make an Audiobook](https://makeanaudiobook.com/))."
+        },
+        {
+          "title": "Selectable PDF text",
+          "body": "Their PDF converter reads selectable text, up to 200 pages, page by page ([Make an Audiobook](https://makeanaudiobook.com/))."
+        },
+        {
+          "title": "DRM-free EPUB path",
+          "body": "They describe the chaptered EPUB path as a DRM-free file ([Make an Audiobook](https://makeanaudiobook.com/))."
+        },
+        {
+          "title": "Studio tools",
+          "body": "Named characters, a pronunciation dictionary, and one-paragraph repair live in the [production studio](https://makeanaudiobook.com/production-studio)."
+        },
+        {
+          "title": "Voice count and cloud option",
+          "body": "Fast has 4 voices and Enhanced Kokoro has 16. Optional cloud voices send selected text to Microsoft ([Make an Audiobook](https://makeanaudiobook.com/))."
+        },
+        {
+          "title": "Language limit on their studio",
+          "body": "Their studio page says the local engines do not narrate Chinese ([production studio](https://makeanaudiobook.com/production-studio))."
+        },
+        {
+          "title": "Phone caution",
+          "body": "A long book is slower on a phone, and the tab must stay open ([Make an Audiobook](https://makeanaudiobook.com/))."
+        },
+        {
+          "title": "One book on the home tool",
+          "body": "Their studio page says free one-book narration stays on the home page ([production studio](https://makeanaudiobook.com/production-studio))."
+        }
+      ]
+    },
+    {
+      "id": "verified-charges",
+      "title": "Their charges",
+      "body": "Two charges from Make an Audiobook, as of 30 Dec 2026. Read them next to our export counts below.",
+      "table": {
+        "caption": "Charges from their own pages",
+        "columns": [
+          "Offer",
+          "Charge",
+          "Scope"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Home tool narration and download",
+              "Free, with no account and no paywall",
+              "Stated on the home page"
+            ],
+            "status": "working",
+            "recordKey": "home-tool-charge",
+            "evidenceRefs": [
+              "ev_115"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://makeanaudiobook.com/"
+          },
+          {
+            "cells": [
+              "Production studio generate and download",
+              "US$9.99 founding price once (regular US$19.99)",
+              "No stated cap on books, no subscription, Google account unlock"
+            ],
+            "status": "working",
+            "recordKey": "production-studio-unlock",
+            "evidenceRefs": [
+              "ev_114"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://makeanaudiobook.com/production-studio"
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
+    },
+    {
+      "id": "where-we-differ",
+      "title": "Where we differ",
+      "body": "Stay with Audiobook Maker if the notes below match the file you want. Leave if the section above is the job.",
+      "items": [
+        {
+          "title": "On your device",
+          "body": "Kokoro is the browser voice and the only model named here. It reads the passage you select on your device and encodes a standard MP3."
+        },
+        {
+          "title": "What you can open",
+          "body": "Open an EPUB, a PDF that already has selectable text, or pasted text. That is the whole free tool."
+        },
+        {
+          "title": "Counted exports",
+          "body": "Export Pass: $9.99 once, lasts 31 days, 12 exports per month. Author: $12 a month, 40 exports per month. Studio: $29 a month, 120 exports per month."
+        },
+        {
+          "title": "Who runs this site",
+          "body": "Audiobook Maker is an independent site run by its owner, not affiliated with Make an Audiobook or the makers of Kokoro."
+        },
+        {
+          "title": "Cancel and refunds",
+          "body": "Cancel and refund rules for those plans are on [the refund page](/refund/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I narrate a book I do not have rights to?",
+      "answer": "No. Narrate only text you have the right to use. That duty is stated on [the terms page](/terms/)."
+    },
+    {
+      "question": "Does their production studio unlock work on Audiobook Maker?",
+      "answer": "No. A Google account unlock on their site does not start a plan here. Buy a plan only on [Audiobook Maker pricing](/pricing/)."
+    },
+    {
+      "question": "How do I report a narration that breaks the rules?",
+      "answer": "Use [the contact form](/contact/). What to include, and how the owner reviews a report, is on [the terms page](/terms/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Compare Audiobook Maker and Make an Audiobook",
+        "description": "Compare Audiobook Maker with Make an Audiobook on charges, files, and where narration runs. Not an affiliated or official page.",
+        "dateModified": "2026-12-30",
+        "author": {
+          "@type": "Organization",
+          "name": "Audiobook Maker",
+          "url": "https://site.example/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Audiobook Maker",
+          "url": "https://site.example/"
+        },
+        "mainEntityOfPage": "https://site.example/compare/makeanaudiobook/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Compare",
+            "item": "https://site.example/compare/makeanaudiobook/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I narrate a book I do not have rights to?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Narrate only text you have the right to use. That duty is stated on the terms page."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does their production studio unlock work on Audiobook Maker?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A Google account unlock on their site does not start a plan here. Buy a plan only on Audiobook Maker pricing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I report a narration that breaks the rules?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the contact form. What to include, and how the owner reviews a report, is on the terms page."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

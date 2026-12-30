@@ -1,0 +1,70 @@
+{
+  "title": "Contact Audiobook Maker",
+  "description": "Write to Audiobook Maker about a result that looks wrong, a missing feature, a plan, or a privacy request.",
+  "h1": "Contact Audiobook Maker",
+  "heroText": "Use the form on this page. The site keeps each message for its owner. There is no phone line and no public address.",
+  "ctas": [
+    {
+      "label": "Back to the tool",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Four kinds of message get a useful reply.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Include the input you gave and the result you expected. A sentence of the passage and the voice name is enough."
+        },
+        {
+          "title": "A missing feature",
+          "body": "Say what you tried to do and where you stopped. The form keeps the request. This page does not promise it will be built."
+        },
+        {
+          "title": "A plan or a charge",
+          "body": "Name the plan and the date of the charge. Billing questions are answered against the record of that payment, and the policy is on [Refunds](/refund/)."
+        },
+        {
+          "title": "Privacy or deletion",
+          "body": "Say whether you want a copy of the account email on file or deletion of the account. The policy is on [Privacy](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot",
+      "title": "What this page cannot help with",
+      "body": "Messages about someone else's recording, a password for a locked file, or a book this site does not host get a short refusal. The tool itself is on the [home page](/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Contact",
+            "item": "https://site.example/contact/"
+          }
+        ]
+      },
+      {
+        "@type": "ContactPage",
+        "name": "Contact Audiobook Maker",
+        "url": "https://site.example/contact/"
+      }
+    ]
+  }
+}

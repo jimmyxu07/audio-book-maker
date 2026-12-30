@@ -1,0 +1,245 @@
+{
+  "title": "Audiobook Maker pricing",
+  "description": "Audiobook Maker pricing for authors who already heard their own passage and want the chapter as a standard MP3.",
+  "h1": "Audiobook Maker pricing",
+  "heroText": "These plans are for an author who has already heard a passage of their own book and wants that chapter as a file a player can open, then the next chapter after it. Preview stays free.",
+  "ctas": [
+    {
+      "label": "Get Export Pass",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "export-pass",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Author",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "author",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Studio",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "studio",
+      "provider": "stripe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Each paid plan uses the same Kokoro voice you already heard. What changes is how many chapters you can take away.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "For a first listen. $0. Hear the passage you selected, in the browser. No account, and no MP3."
+        },
+        {
+          "title": "Export Pass",
+          "body": "Take the chapter with you, with no monthly bill. $9.99 once, lasts 31 days. 12 exports a month. A chapter MP3 you can hand to an editor."
+        },
+        {
+          "title": "Author",
+          "body": "Come back tomorrow and export the next chapter. $12 a month. 40 exports a month. The same Kokoro voice you already heard, as a chapter MP3. Recommended."
+        },
+        {
+          "title": "Studio",
+          "body": "A long backlist, exported as you finish each chapter. $29 a month. 120 exports a month. The same Kokoro voice, for a long list of chapters."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What changes between plans",
+      "body": "One row, one difference.",
+      "table": {
+        "caption": "Plan differences",
+        "columns": [
+          "Free",
+          "Export Pass",
+          "Author",
+          "Studio"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Price",
+              "$0",
+              "$9.99 once",
+              "$12 a month"
+            ],
+            "status": "working",
+            "recordKey": "price",
+            "observedAt": "2026-12-30"
+          },
+          {
+            "cells": [
+              "How long it lasts",
+              "While the page is open",
+              "31 days",
+              "Renews monthly"
+            ],
+            "status": "working",
+            "recordKey": "period",
+            "observedAt": "2026-12-30"
+          },
+          {
+            "cells": [
+              "Exports a month",
+              "None",
+              "12",
+              "40"
+            ],
+            "status": "working",
+            "recordKey": "exports",
+            "observedAt": "2026-12-30"
+          },
+          {
+            "cells": [
+              "Chapter MP3",
+              "No",
+              "Yes",
+              "Yes"
+            ],
+            "status": "working",
+            "recordKey": "mp3",
+            "observedAt": "2026-12-30"
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "The short answers are below."
+    }
+  ],
+  "faq": [
+    {
+      "question": "When does a paid plan start?",
+      "answer": "When checkout completes. Hosted checkout collects the card, and the page states any tax there. Export Pass lasts 31 days from that payment. Author and Studio renew each month until you cancel."
+    },
+    {
+      "question": "How do I cancel?",
+      "answer": "Author and Studio cancel anytime, and the page you paid through is where you do it. They then stop at the end of the month already paid, and exports already made stay yours. Export Pass is a single payment, so there is no renewal to cancel."
+    },
+    {
+      "question": "Can I get a refund?",
+      "answer": "Ask within 14 days of the charge on the [contact form](/contact/), and name the plan and the date. A plan with no export used in that window is refunded in full. Once an export has been downloaded, that charge is not refunded. Details are on [Refunds](/refund/)."
+    },
+    {
+      "question": "What if an export fails?",
+      "answer": "A failed export does not count against the month. Write through the [contact form](/contact/) with the chapter name and what the page showed, and the unused export is restored."
+    },
+    {
+      "question": "Where do the prices come from?",
+      "answer": "Export Pass sits under the one-time unlock charged by [Make an Audiobook](https://makeanaudiobook.com/production-studio), $9.99 founding and $19.99 regular as of 30 Dec 2026. Monthly plans follow the same job, not a listening membership."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pricing",
+            "item": "https://site.example/pricing/"
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Audiobook Maker",
+        "applicationCategory": "MultimediaApplication",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Export Pass",
+            "price": "9.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Author",
+            "price": "12",
+            "priceCurrency": "USD",
+            "billingDuration": "P1M"
+          },
+          {
+            "@type": "Offer",
+            "name": "Studio",
+            "price": "29",
+            "priceCurrency": "USD",
+            "billingDuration": "P1M"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "When does a paid plan start?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When checkout completes. Export Pass lasts 31 days from that payment. Author and Studio renew each month until you cancel."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I cancel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Author and Studio cancel anytime, and the page you paid through is where you do it. They then stop at the end of the month already paid. Export Pass is a single payment, so there is no renewal to cancel."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I get a refund?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ask within 14 days of the charge. A plan with no export used in that window is refunded in full. Once an export has been downloaded, that charge is not refunded."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if an export fails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A failed export does not count against the month. Write with the chapter name and what the page showed, and the unused export is restored."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where do the prices come from?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Export Pass sits under the one-time unlock charged by Make an Audiobook, $9.99 founding and $19.99 regular as of 30 Dec 2026. Monthly plans follow the same job, not a listening membership."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

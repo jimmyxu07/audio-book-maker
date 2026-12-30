@@ -1,0 +1,156 @@
+{
+  "title": "Audiobook Maker terms of use",
+  "description": "Terms for Audiobook Maker, an independent site run by its owner. What you may narrate, how Kokoro runs on your device, paid plans, and how to report misuse.",
+  "h1": "Audiobook Maker terms",
+  "heroText": "Audiobook Maker is an independent site run by its owner. These terms govern narration and paid plans.",
+  "ctas": [
+    {
+      "label": "Make an MP3",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Check plan prices",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "who-accepts",
+      "title": "Who these terms bind",
+      "body": "Using the tool or buying a plan means you accept these terms. The owner did not publish a personal name.",
+      "items": [
+        {
+          "title": "No invented operator",
+          "body": "There is no separate company name, team, or credential behind the site. The person who runs it is bound by this page."
+        },
+        {
+          "title": "Related notices",
+          "body": "Privacy is on [the privacy page](/privacy/). Cookies are on [the cookie notice](/cookies/)."
+        }
+      ]
+    },
+    {
+      "id": "your-text",
+      "title": "Text you may open",
+      "body": "You may narrate only text you have the right to use. Audiobook Maker does not take ownership of your book or of the MP3.",
+      "items": [
+        {
+          "title": "Rights stay with you",
+          "body": "An EPUB, a PDF that already has selectable text, or pasted text must be yours to convert. We do not clear rights for you."
+        },
+        {
+          "title": "The file you keep",
+          "body": "The result is a standard MP3 of the passage you selected. You decide where that file goes after it downloads."
+        }
+      ]
+    },
+    {
+      "id": "narration",
+      "title": "How narration runs",
+      "body": "Kokoro reads the passage you select on your device and encodes a standard MP3. The book is not sent to a speech service.",
+      "items": [
+        {
+          "title": "One named model",
+          "body": "Kokoro is the browser voice, and it is the only model named for this tool. We do not swap in an unnamed model."
+        }
+      ]
+    },
+    {
+      "id": "prohibited-use",
+      "title": "Prohibited use",
+      "body": "Some requests are refused. A confirmed breach can end paid access as well as the narration.",
+      "items": [
+        {
+          "title": "Anyone under 21",
+          "body": "Sexual or romantic content involving anyone under 21 is forbidden, including a request to narrate it."
+        },
+        {
+          "title": "Intimate imagery",
+          "body": "Generating, downloading, or distributing intimate imagery of a person without their consent is forbidden."
+        },
+        {
+          "title": "Other refusals",
+          "body": "Scams, credible violent threats, and help committing a crime are forbidden."
+        },
+        {
+          "title": "What we may do",
+          "body": "We may refuse the narration and end the paid plan. We do not promise to block a device."
+        },
+        {
+          "title": "How to report",
+          "body": "Send the report through [the contact form](/contact/). Name the page, what was narrated, and which rule it breaks."
+        },
+        {
+          "title": "How a report is reviewed",
+          "body": "The owner, not an outside team, reads each report against these rules. A report that shows no breach leads to no action."
+        }
+      ]
+    },
+    {
+      "id": "plans",
+      "title": "Paid plans",
+      "body": "The three paid plans are priced as follows. Cancel and refund rules are on [the refund page](/refund/).",
+      "items": [
+        {
+          "title": "Export Pass",
+          "body": "Export Pass is $9.99 once, lasts 31 days, with 12 exports per month."
+        },
+        {
+          "title": "Author",
+          "body": "Author is $12 a month with 40 exports per month."
+        },
+        {
+          "title": "Studio",
+          "body": "Studio is $29 a month with 120 exports per month."
+        },
+        {
+          "title": "What a plan buys",
+          "body": "A paid plan buys the export count named with it. It does not add a second model or a cast of characters."
+        }
+      ]
+    },
+    {
+      "id": "no-affiliation",
+      "title": "Names and liability",
+      "body": "The MP3 is a narration of text, not a studio recording. We do not promise store acceptance or a fixed accent.",
+      "items": [
+        {
+          "title": "Not affiliated",
+          "body": "Audiobook Maker is not affiliated with Make an Audiobook or with the makers of Kokoro. Names identify the voice and the other tool."
+        },
+        {
+          "title": "Changes to these terms",
+          "body": "We may update this page. The text you read is the current version. Continued use after a change means you accept it."
+        },
+        {
+          "title": "The other tool",
+          "body": "A side-by-side of the two tools is on [the comparison page](/compare/makeanaudiobook/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Terms",
+            "item": "https://site.example/terms/"
+          }
+        ]
+      }
+    ]
+  }
+}

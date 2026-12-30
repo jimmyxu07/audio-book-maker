@@ -1,0 +1,85 @@
+{
+  "title": "Audiobook Maker privacy",
+  "description": "What Audiobook Maker handles: the file you open, your account email, and payment records held by the checkout provider.",
+  "h1": "Audiobook Maker privacy",
+  "heroText": "Audiobook Maker is an independent site run by its owner. The reading happens in your browser. This page says what is handled, who handles it, and how long it is kept.",
+  "ctas": [
+    {
+      "label": "Ask a privacy question",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-handled",
+      "title": "What is handled",
+      "body": "Three categories, and nothing else. There is no advertising cookie and no tracking cookie.",
+      "items": [
+        {
+          "title": "The file or text you open",
+          "body": "You provide it, so the page can read the passage you asked for. It stays in your browser for that request and is not kept after you leave unless you save it there yourself."
+        },
+        {
+          "title": "Account email",
+          "body": "You give it at sign-in. It is used for sign-in, purchases, and the receipts that go with them, and it is kept while the account is open."
+        },
+        {
+          "title": "Payment details",
+          "body": "You give them at checkout. The hosted payment provider holds them. This site never stores the card."
+        }
+      ]
+    },
+    {
+      "id": "who-handles-it",
+      "title": "Who handles it, and for how long",
+      "body": "The browser processes the file. The sign-in provider processes the account email. The hosted payment provider processes the card.",
+      "items": [
+        {
+          "title": "Your rights",
+          "body": "Ask for a copy of the account email on file, or ask for the account to be deleted, through the [contact form](/contact/). Deletion removes the email. Audio you saved in the browser is removed by clearing that browser's stored data."
+        },
+        {
+          "title": "Cookies",
+          "body": "Only the cookies sign-in and checkout need. Withdraw them by clearing this site's cookies in the browser. The categories are listed on [Cookies](/cookies/)."
+        },
+        {
+          "title": "Law that applies",
+          "body": "The site is open to visitors everywhere. Where your home law is stricter, that law applies to you."
+        }
+      ]
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (success or failure, duration, file size band) so the owner can see whether the tool is working. The passage, the book and the audio stay in your browser. A paid export records that a checkout completed, not the words that were read."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Privacy",
+            "item": "https://site.example/privacy/"
+          }
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "name": "Audiobook Maker privacy",
+        "url": "https://site.example/privacy/"
+      }
+    ]
+  }
+}

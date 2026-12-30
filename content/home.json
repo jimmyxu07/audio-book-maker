@@ -1,0 +1,221 @@
+{
+  "title": "Audiobook Maker: turn your book into an MP3",
+  "description": "Audiobook Maker reads your EPUB, text-layer PDF or pasted text in the browser with Kokoro. Free preview. Paid plans export a standard MP3.",
+  "h1": "Audiobook Maker for your own book",
+  "heroText": "Audiobook Maker reads a passage you select from your own EPUB, a PDF that already has a text layer, or pasted text. Kokoro, an 82 million parameter text to speech model, speaks that passage on your device, so the local file never leaves the browser. Preview is free. A standard MP3 is a paid export, and the plans are on [Pricing](/pricing/).",
+  "ctas": [
+    {
+      "label": "Read this passage",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See export plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "Three steps to a spoken passage",
+      "body": "The first visit downloads the English voice once, about 92.4 MB for the 8-bit model, then later visits reuse it. Encoding uses a JavaScript MP3 encoder that runs in the same browser, as its [encoder notes](https://github.com/zhuker/lamejs/blob/master/README.md) describe.",
+      "steps": [
+        {
+          "title": "Open your book",
+          "body": "Open an EPUB, a PDF whose pages already carry selectable text, or paste the passage. A scanned PDF with no text layer has nothing to read."
+        },
+        {
+          "title": "Hear the selected passage",
+          "body": "Pick one of the fixed English voices and hear the passage you selected. Playback speed follows the voice, and the page does not promise a duration."
+        },
+        {
+          "title": "Take the chapter as MP3",
+          "body": "A paid plan encodes that chapter as a standard MP3 a player can open. Sign in from the header, then choose a plan on [Pricing](/pricing/)."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What this page will not do",
+      "body": "The voice is English only, with American and British voices in the set, and speed depends on the device in front of you. The model card is published by the [model's publisher](https://github.com/hexgrad/kokoro).",
+      "items": [
+        {
+          "title": "No scan reading",
+          "body": "A photo of a page is not text. A scanned PDF needs its own text layer before this page can read it."
+        },
+        {
+          "title": "No cloned voice",
+          "body": "Voices are the fixed set that ships with the model. There is no voice cloning and no cast of characters."
+        },
+        {
+          "title": "No store of finished books",
+          "body": "This page reads your manuscript. It does not sell books someone else recorded."
+        }
+      ]
+    },
+    {
+      "id": "how-others-charge",
+      "title": "How other tools charge for the same job",
+      "body": "Figures below were read on 30 Dec 2026 from each product's own page. Audiobook Maker is an independent site and is not affiliated with any of them.",
+      "table": {
+        "caption": "What each tool sells for reading your own text",
+        "columns": [
+          "Tool",
+          "What you pay for",
+          "Where the reading happens",
+          "Takeaway file"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Audiobook Maker",
+              "Free preview of a selected passage; paid plans export a chapter MP3",
+              "In the browser, on the device",
+              "Standard MP3 on a paid plan"
+            ],
+            "status": "working",
+            "recordKey": "audiobook-maker",
+            "evidenceRefs": [
+              "ev_114"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+          },
+          {
+            "cells": [
+              "Make an Audiobook",
+              "Founder unlock $9.99 once, regular $19.99, no expiry, as of 30 Dec 2026",
+              "In the browser; local voices, manuscript stays on the device",
+              "Download audiobook ZIP"
+            ],
+            "status": "working",
+            "recordKey": "makeanaudiobook",
+            "evidenceRefs": [
+              "ev_111"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://makeanaudiobook.com/production-studio"
+          },
+          {
+            "cells": [
+              "ElevenLabs",
+              "Starter $6 a month, first month $1; Creator $22 a month, first month $11, as of 30 Dec 2026",
+              "Cloud voices, with a commercial licence",
+              "Credits for cloud speech, not a chapter MP3 from this browser"
+            ],
+            "status": "working",
+            "recordKey": "elevenlabs",
+            "evidenceRefs": [
+              "ev_112"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://elevenlabs.io/pricing"
+          },
+          {
+            "cells": [
+              "Speechify",
+              "Premium $139 a year, about $11.58 a month, as of 30 Dec 2026",
+              "Listening app for your own files",
+              "Playback in the app, not a chapter MP3 you take away"
+            ],
+            "status": "working",
+            "recordKey": "speechify",
+            "evidenceRefs": [
+              "ev_113"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://speechify.com/pricing/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "Who can use the MP3 I export?",
+      "answer": "You can. The file is for your own proofing, an editor, or your own release process. It is not a licence to publish someone else's manuscript, and the terms on [Terms](/terms/) say what the file may not be used for."
+    },
+    {
+      "question": "Does the preview cost anything?",
+      "answer": "No. Hearing the passage you selected is free, with no account. The charge starts when you want that chapter as a file you can take away. Plan names and prices are only on [Pricing](/pricing/)."
+    },
+    {
+      "question": "Will a locked or encrypted file open?",
+      "answer": "No. An encrypted file stays closed. Export the book from the app that holds the password, then open that copy here."
+    },
+    {
+      "question": "Can I come back and keep listening?",
+      "answer": "A paid plan keeps the chapter audio in this browser so you can return and continue. Clearing the browser's stored data removes it, because nothing was uploaded."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Audiobook Maker",
+        "url": "https://site.example/",
+        "publisher": {
+          "@id": "https://site.example/#org"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#org",
+        "name": "Audiobook Maker",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Audiobook Maker",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "Reads a selected passage from your EPUB, text-layer PDF or pasted text in the browser, and exports a standard MP3 on a paid plan."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Who can use the MP3 I export?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can. The file is for your own proofing, an editor, or your own release process. It is not a licence to publish someone else's manuscript."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the preview cost anything?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Hearing the passage you selected is free, with no account. The charge starts when you want that chapter as a file you can take away."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will a locked or encrypted file open?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. An encrypted file stays closed. Export the book from the app that holds the password, then open that copy here."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I come back and keep listening?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A paid plan keeps the chapter audio in this browser so you can return and continue. Clearing the browser's stored data removes it, because nothing was uploaded."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

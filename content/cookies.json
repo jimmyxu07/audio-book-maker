@@ -1,0 +1,95 @@
+{
+  "title": "Audiobook Maker cookie notice",
+  "description": "Cookies on Audiobook Maker: a session cookie after sign-in, what stays on your device, and how to block a cookie you do not want.",
+  "h1": "Audiobook Maker cookies",
+  "heroText": "This notice says which cookies Audiobook Maker may set. It is an independent site run by its owner.",
+  "ctas": [
+    {
+      "label": "Make an MP3",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Check plan prices",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-we-store",
+      "title": "What is not a cookie",
+      "body": "Narration is separate from this notice. A cookie is not how the passage is read.",
+      "items": [
+        {
+          "title": "On your device",
+          "body": "Kokoro reads the passage you select on your device. That narration is not an advertising cookie."
+        },
+        {
+          "title": "No ad network",
+          "body": "We do not sell browsing data, and we do not set an advertising cookie or an analytics cookie."
+        }
+      ]
+    },
+    {
+      "id": "cookies-we-set",
+      "title": "Cookies we may set",
+      "body": "A sign-in can set one cookie. It exists so that sign-in can continue on this browser.",
+      "items": [
+        {
+          "title": "Sign-in",
+          "body": "If you sign in, a session cookie keeps that sign-in on this browser until you sign out or it expires."
+        },
+        {
+          "title": "Nothing else",
+          "body": "We do not set a cookie to remember a book, a voice, or a finished MP3."
+        },
+        {
+          "title": "Plans are separate",
+          "body": "What a paid plan costs is on [the pricing page](/pricing/). A cookie is not how a plan is priced."
+        }
+      ]
+    },
+    {
+      "id": "your-choice",
+      "title": "Refusing a cookie",
+      "body": "You can block cookies in the browser. Blocking the session cookie can stop sign-in.",
+      "items": [
+        {
+          "title": "What still runs",
+          "body": "Refusing an advertising cookie changes nothing here, because we do not set one."
+        },
+        {
+          "title": "What may stop",
+          "body": "Refusing the session cookie can block sign-in. [Write to us](/contact/) if a sign-in cookie looks wrong."
+        },
+        {
+          "title": "Other notices",
+          "body": "How a message is kept is on [the privacy page](/privacy/). Rules of use are on [the terms page](/terms/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Cookies",
+            "item": "https://site.example/cookies/"
+          }
+        ]
+      }
+    ]
+  }
+}

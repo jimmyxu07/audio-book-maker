@@ -1,0 +1,16 @@
+{
+  "name": "Audiobook Maker",
+  "short_name": "Audiobook Maker",
+  "description": "Open your EPUB, PDF, or pasted text, preview a voice in your browser, and export an MP3. Your file stays on your device.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#16324a",
+  "theme_color": "#16324a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
