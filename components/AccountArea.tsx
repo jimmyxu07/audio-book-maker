@@ -6,7 +6,7 @@
 // <AccountArea layout="list" /> in the phone menu. Its look is the site's: the CSS variables its globals.css defines
 // (--accent, --on-accent, --background, --surface, --text, --text-muted, --line, --radius, --radius-control).
 //
-//   - Signed out: one "Sign in" control (data-shipsite-google-login) from GET /api/auth/config: ready, a link to
+//   - Signed out: one "Sign in" control (data-account-entry) from GET /api/auth/config: ready, a link to
 //     /api/auth/google/start?returnTo=<this page>. A failed config read can be retried without leaving the page.
 //   - Signed in: the avatar (the Google picture, else the initial) and the name or the email before the @
 //     (data-shipsite-account), opening a menu: the plan, Manage subscription (/api/pay/portal) for a subscriber or
@@ -252,7 +252,7 @@ function ContinueHere({ here, options, googleReady, words }: {
           <strong id={title}>{words.signIn}</strong>
           <button type="button" aria-label={words.close} style={{border:0,borderRadius:"50%",width:36,height:36,background:"#f1f4f6",color:"#223344",fontSize:22,cursor:"pointer"}} onClick={() => modal.current?.close()}>&times;</button>
         </div>
-        {googleReady && <a href={`/api/auth/google/start?returnTo=${encodeURIComponent(here)}`} data-shipsite-google-login="true" onClick={loginStarted}
+        {googleReady && <a href={`/api/auth/google/start?returnTo=${encodeURIComponent(here)}`} data-account-entry="true" onClick={loginStarted}
           style={{...look.signIn,justifyContent:"center"}}>{words.google}</a>}
         {options.email && <form style={{display:"grid",gap:10}} onSubmit={async e=>{
           e.preventDefault();
@@ -327,8 +327,8 @@ export function AccountAreaView({ account, layout = "menu", labels, planName, pr
               try { await refreshAccount(); } finally { setRetrying(false); }
             }}>{words.retrySignIn}</button>
         ) : account.status === "signed-out" && account.options ? <ContinueHere here={here} options={account.options} googleReady={ready} words={words}/> : ready
-          ? <a href={`/api/auth/google/start?returnTo=${encodeURIComponent(here)}`} data-shipsite-google-login="true" onClick={loginStarted} style={look.signIn}>{words.signIn}</a>
-          : <button type="button" disabled data-shipsite-google-login="true" onClick={loginStarted} style={{ ...look.signIn, ...look.disabled }}>{account.status === "loading" ? words.signIn : words.comingSoon}</button>}
+          ? <a href={`/api/auth/google/start?returnTo=${encodeURIComponent(here)}`} data-account-entry="true" onClick={loginStarted} style={look.signIn}>{words.signIn}</a>
+          : <button type="button" disabled data-account-entry="true" onClick={loginStarted} style={{ ...look.signIn, ...look.disabled }}>{account.status === "loading" ? words.signIn : words.comingSoon}</button>}
       </div>
     );
   }

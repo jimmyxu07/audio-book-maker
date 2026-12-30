@@ -17,6 +17,13 @@ export function ComparePage({ route, content, config }: { route: Route; content:
           <Section key={section.id} id={section.id}>
             <h2>{section.title}</h2>
             {section.body ? <p>{renderInline(section.body)}</p> : null}
+            {section.items?.length ? (
+              <ul className="am-points">
+                {section.items.map((item) => (
+                  <li key={item.title}><strong>{item.title}.</strong> {renderInline(item.body)}</li>
+                ))}
+              </ul>
+            ) : null}
             {section.table ? (
               <div className="ss-scroll">
                 <table>

@@ -8,7 +8,6 @@
       "label": "Get Export Pass",
       "href": "/pricing/",
       "primary": false,
-      "action": "checkout",
       "product": "export-pass",
       "provider": "stripe"
     },
@@ -16,7 +15,6 @@
       "label": "Get Author",
       "href": "/pricing/",
       "primary": true,
-      "action": "checkout",
       "product": "author",
       "provider": "stripe"
     },
@@ -24,7 +22,6 @@
       "label": "Get Studio",
       "href": "/pricing/",
       "primary": false,
-      "action": "checkout",
       "product": "studio",
       "provider": "stripe"
     }

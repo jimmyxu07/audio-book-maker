@@ -3,7 +3,6 @@
 import { useState } from "react";
 import { usePathname } from "next/navigation";
 import { Brand, Footer, Header } from "@/components/Layout";
-import { AccountArea } from "@/components/AccountArea";
 import type { SiteConfig } from "@/lib/site-config";
 
 function pathOf(href: string): string {
@@ -43,7 +42,6 @@ export function SiteHeader({
         links={nav}
         actions={
           <>
-            <AccountArea />
             <button
               type="button"
               className="ss-menu"
@@ -63,7 +61,6 @@ export function SiteHeader({
               {link.label}
             </a>
           ))}
-          <AccountArea layout="list" />
         </div>
       ) : null}
     </>
